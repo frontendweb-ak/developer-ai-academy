@@ -133,10 +133,12 @@ export function DashboardPage() {
                 Get your recommended path
               </li>
             </ul>
-            <p className="mt-6 border-t border-neutral-100 pt-4 text-xs leading-5 text-neutral-500">
-              Profile setup and assessment are the next product workflow to
-              implement.
-            </p>
+            <Link
+              href="/onboarding"
+              className="mt-6 inline-flex min-h-11 w-full items-center justify-center rounded-xl bg-neutral-950 px-4 py-3 text-sm font-semibold text-white transition hover:bg-neutral-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-950"
+            >
+              Set up developer profile
+            </Link>
           </aside>
         </section>
 
