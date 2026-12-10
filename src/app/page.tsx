@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function HomePage() {
   return (
     <main className="mx-auto flex min-h-screen w-full max-w-5xl flex-col justify-center px-6 py-24">
@@ -29,6 +31,13 @@ export default function HomePage() {
           Advance
         </span>
       </div>
+
+      <Link
+        href="/dashboard"
+        className="mt-10 inline-flex w-fit items-center justify-center rounded-xl bg-neutral-950 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-neutral-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-950"
+      >
+        Open learner workspace
+      </Link>
     </main>
   );
 }
